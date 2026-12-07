@@ -1,0 +1,115 @@
+{
+  "device": {
+    "name": "Tesla P40",
+    "major": 6,
+    "minor": 1,
+    "driver": 13000,
+    "compatible": 1,
+    "memory": 25662586880,
+    "ordinal": 0
+  },
+  "tests": {
+    "fast": {
+      "error": 0.00639432883298321,
+      "run": {
+        "mode": 1,
+        "reason": 0,
+        "milliseconds": 0.6367359757423401,
+        "tflops": 0.05990391222285018,
+        "accelerated": 1,
+        "native": 0,
+        "fallback": 0,
+        "logical_ops": 38142976,
+        "workspace_bytes": 1315840
+      }
+    },
+    "balanced": {
+      "error": 0.0009358850198932956,
+      "run": {
+        "mode": 3,
+        "reason": 0,
+        "milliseconds": 0.7592639923095703,
+        "tflops": 0.05023677717676908,
+        "accelerated": 1,
+        "native": 0,
+        "fallback": 0,
+        "logical_ops": 38142976,
+        "workspace_bytes": 2106368
+      }
+    },
+    "precise": {
+      "error": 0.0009358850198932956,
+      "run": {
+        "mode": 3,
+        "reason": 0,
+        "milliseconds": 0.1924159973859787,
+        "tflops": 0.19823183372579326,
+        "accelerated": 1,
+        "native": 0,
+        "fallback": 0,
+        "logical_ops": 38142976,
+        "workspace_bytes": 2106368
+      }
+    },
+    "native": {
+      "error": 1.4320378076808486e-07,
+      "run": {
+        "mode": 4,
+        "reason": 0,
+        "milliseconds": 8.495648384094238,
+        "tflops": 0.004489707468521439,
+        "accelerated": 0,
+        "native": 1,
+        "fallback": 0,
+        "logical_ops": 38142976,
+        "workspace_bytes": 2106368
+      }
+    },
+    "auto": {
+      "error": 1.4320378076808486e-07,
+      "run": {
+        "mode": 4,
+        "reason": 7,
+        "milliseconds": 0.02860799990594387,
+        "tflops": 1.3332975435334453,
+        "accelerated": 0,
+        "native": 1,
+        "fallback": 1,
+        "logical_ops": 38142976,
+        "workspace_bytes": 2106368
+      }
+    },
+    "tolerance_requires_native": {
+      "mode": 4,
+      "reason": 2,
+      "milliseconds": 0.027648000046610832,
+      "tflops": 1.3795925902667838,
+      "accelerated": 0,
+      "native": 1,
+      "fallback": 1,
+      "logical_ops": 38142976,
+      "workspace_bytes": 2106368
+    },
+    "aligned_outliers": {
+      "mode": 4,
+      "reason": 3,
+      "milliseconds": 0.16713599860668182,
+      "tflops": 0.2282152038936937,
+      "accelerated": 0,
+      "native": 1,
+      "fallback": 1,
+      "logical_ops": 38142976,
+      "workspace_bytes": 2106368
+    },
+    "nonfinite_fallback": "passed on all three paths",
+    "zeros_and_cancellation": 1.239776611328125e-05,
+    "strides_broadcast_batched_scalars": "passed",
+    "repeated_calls": "11 calls with identical results",
+    "out_of_memory_recovery": "passed",
+    "disabled_fallback_and_int32_guard": "passed",
+    "pytorch_nondefault_stream": {
+      "error": 0.0009804427390918136,
+      "accelerated": 3
+    }
+  }
+}
