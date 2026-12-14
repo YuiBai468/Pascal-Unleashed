@@ -1,5 +1,62 @@
 # Pascal Unleashed v2.0.0
 
+**Practical accelerated GEMM for NVIDIA Pascal GPUs on Windows — FP16 inputs, INT8/DP4A computation, FP32 output.**
+
+[English](#overview) · [简体中文](#中文文档) · [Download v2.0.0](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v2.0.0) · [MIT License](LICENSE)
+
+## Overview
+
+Pascal Unleashed is an experimental open-source GEMM runtime for older CUDA hardware. It encodes supported FP16 matrices for INT8 computation using DP4A, reconstructs the result, and retains native fallback paths. The goal is to make useful matrix workloads faster on inexpensive legacy GPUs without requiring Tensor Cores.
+
+The v2.0.0 release is validated on a Tesla P40 (compute capability 6.1), with a Windows x64 control panel, CUDA/C/C++ SDK, NumPy and PyTorch inference interfaces, and process-level opt-in acceleration. Existing CUDA device buffers can be used directly.
+
+## Reproducible performance on Tesla P40
+
+| Mode | End-to-end effective throughput | Observed relative Frobenius error | Test groups |
+| --- | ---: | ---: | ---: |
+| Fast | 22.664–22.872 T/s | 0.498069–0.499476% | 17 |
+| Slow | 18.665–18.758 T/s | 0.099309–0.099574% | 10 |
+
+These are maintainer-run measurements for 4096 × 4096 × 4096 GEMM with independent Gaussian FP16 inputs already in GPU memory and FP32 output. Accuracy is measured against NumPy FP64 GEMM across all 16,777,216 output elements. Throughput is logical 2MNK divided by elapsed CUDA-event time, including encoding, transposition, GEMM, reconstruction and writeback. It is **effective GEMM throughput, not native FP16 hardware FLOPS**. Results do not establish universal error bounds or performance on arbitrary model layers.
+
+- [Benchmark methodology, raw measurements and reproduction commands](pascal-unleashed-v2/BENCHMARKS.md)
+- [Mathematical derivation and research](pascal-unleashed-v2/RESEARCH.md)
+- [Compatibility and known limitations](pascal-unleashed-v2/COMPATIBILITY.md)
+
+## Quick start
+
+1. Download the Windows installer or portable archive from the [v2.0.0 release](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v2.0.0). For the portable version, extract the archive and run `PascalUnleashedPanel.exe`.
+2. Select your Tesla P40 and configure the CUDA 12 library directory (for PyTorch, its `torch/lib` directory may be used). Check the backend.
+3. Open the matrix benchmark, select the 4096³ shape and run the fast and slow modes to compare throughput and numerical error with native computation.
+4. To integrate with an existing Python inference application, configure the interpreter and script in the panel or use the documented SDK. Verify actual DP4A execution rather than assuming that every operation is accelerated.
+
+See the [installation guide](pascal-unleashed-v2/INSTALL.md) and [API reference](pascal-unleashed-v2/API.md) for C/C++, CUDA, Python and PyTorch examples.
+
+## Scope and limitations
+
+- Only Tesla P40 on Windows x64 has been validated as a release test platform; other compute capability 6.1 GPUs need independent testing.
+- The library accelerates supported matrix multiplication, not every operation, full training or arbitrary CUDA applications.
+- Quantization error depends on input distribution, outliers and cancellation. Compare actual workloads with native computation before relying on the accelerated path.
+- CUDA 12 libraries and NVIDIA drivers are provided by the user's environment. Unsupported calls may fall back to native computation.
+- Linux support and broader GPU compatibility are not established.
+
+## Releases and contributing
+
+[v2.0.0 (2026-12-07)](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v2.0.0) provides two acceleration modes, a Windows installer, portable archive, Python wheel, source and checksum manifest. [v1.0.0 (2026-11-25)](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v1.0.0) preserves the original runtime and research milestones.
+
+The source build requires Python 3.12, NumPy, Zig 0.15.2, .NET Framework 4.x and CUDA 12 NVRTC/cuBLAS; see the original build instructions below. The project is MIT-licensed.
+
+Independent reproductions, compatibility reports, numerical failure cases and integration contributions are welcome. Please include GPU model, driver/CUDA versions, matrix shapes, mode, timing method and error reference when reporting results.
+
+[Changelog](pascal-unleashed-v2/CHANGELOG.md) · [Roadmap](pascal-unleashed-v2/ROADMAP.md) · [Issues](https://github.com/YuiBai468/Pascal-Unleashed/issues)
+
+---
+
+## 中文文档
+
+
+### Pascal Unleashed v2.0.0
+
 Pascal Unleashed 是 Windows x64 上的 FP16 矩阵乘法计算库。它将支持的 GEMM 编码为 INT8，在 NVIDIA Pascal 上用 DP4A 执行乘加，再重构结果。支持已有 CUDA 显存、C/C++、NumPy 和 PyTorch 推理接入。本版在 Tesla P40 上验收。
 
 ## 下载与运行
