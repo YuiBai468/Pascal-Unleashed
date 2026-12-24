@@ -2,7 +2,7 @@
 
 **Practical accelerated GEMM for NVIDIA Pascal GPUs on Windows — FP16 inputs, INT8/DP4A computation, FP32 output.**
 
-[English](#overview) · [简体中文](#中文文档) · [Download v2.0.0](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v2.0.0) · [MIT License](LICENSE)
+[English](#overview) · [简体中文](#中文文档) · [Download v2.0.0](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v2.0.0) · [MIT + NO CLAUDE (MITNC-1.0) License](LICENSE)
 
 ## Overview
 
@@ -44,7 +44,7 @@ See the [installation guide](pascal-unleashed-v2/INSTALL.md) and [API reference]
 
 [v2.0.0 (2026-12-07)](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v2.0.0) provides two acceleration modes, a Windows installer, portable archive, Python wheel, source and checksum manifest. [v1.0.0 (2026-11-25)](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v1.0.0) preserves the original runtime and research milestones.
 
-The source build requires Python 3.12, NumPy, Zig 0.15.2, .NET Framework 4.x and CUDA 12 NVRTC/cuBLAS; see the original build instructions below. The project is MIT-licensed.
+The source build requires Python 3.12, NumPy, Zig 0.15.2, .NET Framework 4.x and CUDA 12 NVRTC/cuBLAS; see the original build instructions below. The project is licensed under MITNC-1.0.
 
 Independent reproductions, compatibility reports, numerical failure cases and integration contributions are welcome. Please include GPU model, driver/CUDA versions, matrix shapes, mode, timing method and error reference when reporting results.
 
@@ -94,6 +94,6 @@ $cuda12 = 'C:\path\to\cuda12\bin'
 - [数学推导](pascal-unleashed-v2/RESEARCH.md) · [设备与应用兼容性](pascal-unleashed-v2/COMPATIBILITY.md)
 - [版本历史](pascal-unleashed-v2/CHANGELOG.md) · [路线图](pascal-unleashed-v2/ROADMAP.md)
 
-源码采用 [MIT 许可证](pascal-unleashed-v2/LICENSE)。CUDA 库和驱动由用户环境提供。
+源码采用 [MIT + NO CLAUDE (MITNC-1.0) 许可证](pascal-unleashed-v2/LICENSE)。CUDA 库和驱动由用户环境提供。
 
 [v1.0.0 历史发行版](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v1.0.0)

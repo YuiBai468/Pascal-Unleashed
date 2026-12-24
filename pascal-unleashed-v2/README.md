@@ -37,4 +37,4 @@ $cuda12 = 'C:\path\to\cuda12\bin'
 - [数学推导](RESEARCH.md) · [设备与应用兼容性](COMPATIBILITY.md)
 - [版本历史](CHANGELOG.md) · [路线图](ROADMAP.md)
 
-源码采用 [MIT 许可证](LICENSE)。CUDA 库和驱动由用户环境提供。
+源码采用 [MIT + NO CLAUDE (MITNC-1.0) 许可证](LICENSE)。CUDA 库和驱动由用户环境提供。

@@ -43,4 +43,4 @@ P40 上，发布版极速在 `16384×16384×8192` 实测 **23.62 T/s**，均衡�
 - [设备、应用和算子兼容性](COMPATIBILITY.md)
 - [版本历史](CHANGELOG.md)、[路线图](ROADMAP.md)、[构建和交接](HANDOFF.md)
 
-源代码使用 [MIT](LICENSE)。NVIDIA 的 CUDA 库和驱动由用户现有环境提供，模型文件也由用户自己的应用提供。
+源代码使用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)。NVIDIA 的 CUDA 库和驱动由用户现有环境提供，模型文件也由用户自己的应用提供。
