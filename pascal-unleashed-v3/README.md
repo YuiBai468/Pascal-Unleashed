@@ -4,7 +4,7 @@
 
 On a Tesla P40, INT8 sampling reached **1.85×** on XXX-Ray and **1.58×** on Anima Turbo versus native FP32. Compare the same seeds below. The three presets trade image similarity for speed.
 
-[下载 Windows x64 便携包 · Download](https://github.com/YuiBai468/Pascal-Unleashed/releases/download/v3.0.0/Pascal-Unleashed-v3.0.0-Windows-x64.zip) · [16 张原图与离线滑动对比 · Gallery](https://github.com/YuiBai468/Pascal-Unleashed/releases/download/v3.0.0/Pascal-Unleashed-v3.0.0-Gallery.zip) · [发布说明 · Release](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v3.0.0)
+[下载 Windows x64 便携包 · Download](https://github.com/YuiBai468/Pascal-Unleashed/releases/download/v3.0.0/Pascal-Unleashed-v3.0.0-Windows-x64.zip) · [16 张原图与离线滑动对比 · Gallery](https://github.com/YuiBai468/Pascal-Unleashed/releases/download/v3.0.0/Pascal-Unleashed-v3.0.0-Gallery.zip) · [发布说明 · Release](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v3.0.0) · [MIT-NOCLAUDE (MITNC-1.0)](LICENSE)
 
 | P40 · batch 1 | FP32 原生 | Slow 低速 | Fast 高速 | INT8 | INT8 每张节省 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -81,3 +81,8 @@ $py = Join-Path $ci '.venv\Scripts\python.exe'
 
 [SDK 与 PyTorch 用法](src/API.md) · [方阵与矩形实测](DEV2.md) · [低速档排查记录](RESULTS.md) · [许可证](LICENSE)
 
+## 许可协议 · License
+
+本项目采用 [MIT-NOCLAUDE（MITNC-1.0）](LICENSE)，源码公开。第 2 条明确排除 Anthropic 及条款定义的相关主体。独立用户为自身目的选用工具的规定见第 2(c) 条。再分发时请保留版权声明、授权声明及第 2 条。
+
+This project is source-available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and related parties as defined in the license. See Section 2(c) for independent users. The SPDX identifier is `LicenseRef-MITNC-1.0`.

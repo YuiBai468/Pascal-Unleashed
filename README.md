@@ -4,7 +4,7 @@
 
 On a Tesla P40, INT8 sampling reached **1.85×** on XXX-Ray and **1.58×** on Anima Turbo versus native FP32. Compare the same seeds below. The three presets trade image similarity for speed.
 
-[下载 Windows x64 便携包 · Download](https://github.com/YuiBai468/Pascal-Unleashed/releases/download/v3.0.0/Pascal-Unleashed-v3.0.0-Windows-x64.zip) · [16 张原图与离线滑动对比 · Gallery](https://github.com/YuiBai468/Pascal-Unleashed/releases/download/v3.0.0/Pascal-Unleashed-v3.0.0-Gallery.zip) · [发布说明 · Release](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v3.0.0)
+[下载 Windows x64 便携包 · Download](https://github.com/YuiBai468/Pascal-Unleashed/releases/download/v3.0.0/Pascal-Unleashed-v3.0.0-Windows-x64.zip) · [16 张原图与离线滑动对比 · Gallery](https://github.com/YuiBai468/Pascal-Unleashed/releases/download/v3.0.0/Pascal-Unleashed-v3.0.0-Gallery.zip) · [发布说明 · Release](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v3.0.0) · [MIT-NOCLAUDE (MITNC-1.0)](LICENSE)
 
 | P40 · batch 1 | FP32 原生 | Slow 低速 | Fast 高速 | INT8 | INT8 每张节省 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -49,6 +49,12 @@ Extract the entire Windows x64 ZIP. Run the command above from the extracted pro
 
 ---
 
+## 许可协议 · License
+
+本项目采用 [MIT-NOCLAUDE（MITNC-1.0）](LICENSE)，源码公开。第 2 条明确排除 Anthropic 及条款定义的相关主体。独立用户为自身目的选用工具的规定见第 2(c) 条。再分发时请保留版权声明、授权声明及第 2 条。
+
+This project is source-available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and related parties as defined in the license. See Section 2(c) for independent users. The SPDX identifier is `LicenseRef-MITNC-1.0`.
+
 <details>
 <summary>历史版本 · v2.0.0 SDK, Windows panel and benchmarks</summary>
 
@@ -60,7 +66,7 @@ Extract the entire Windows x64 ZIP. Run the command above from the extracted pro
 
 ## Overview
 
-Pascal Unleashed is an experimental open-source GEMM runtime for older CUDA hardware. It encodes supported FP16 matrices for INT8 computation using DP4A, reconstructs the result, and retains native fallback paths. The goal is to make useful matrix workloads faster on inexpensive legacy GPUs without requiring Tensor Cores.
+Pascal Unleashed is an experimental source-available GEMM runtime for older CUDA hardware. It encodes supported FP16 matrices for INT8 computation using DP4A, reconstructs the result, and retains native fallback paths. The goal is to make useful matrix workloads faster on inexpensive legacy GPUs without requiring Tensor Cores.
 
 The v2.0.0 release is validated on a Tesla P40 (compute capability 6.1), with a Windows x64 control panel, CUDA/C/C++ SDK, NumPy and PyTorch inference interfaces, and process-level opt-in acceleration. Existing CUDA device buffers can be used directly.
 
