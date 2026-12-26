@@ -1,0 +1,154 @@
+{
+  "model": "turbo",
+  "scene": "lighthouse",
+  "prompt": "A red lighthouse on a rocky island, clear blue sky, sea foam, sunset light, seagulls, detailed landscape illustration, no people",
+  "negative": "blurry, text, watermark",
+  "seed": 182542122411276,
+  "steps": 8,
+  "width": 1024,
+  "height": 1024,
+  "cfg": 1.0,
+  "sampler": "euler",
+  "scheduler": "simple",
+  "mode": "int8",
+  "round": 1,
+  "init_s": 0.0013769000015599886,
+  "sample_s": 12.249782999999297,
+  "close_s": 0.001538099999379483,
+  "decode_s": 0.8261706000012055,
+  "total_s": 13.078868600001442,
+  "peak_torch_bytes": 13833148928,
+  "metrics": {
+    "accelerated": 3754,
+    "native": 0,
+    "packed": 515,
+    "hits": 3239,
+    "logical_ops": 108743230488576,
+    "cache_bytes": 2063615232,
+    "shapes": [
+      [
+        33,
+        1024,
+        1024,
+        37
+      ],
+      [
+        29,
+        1024,
+        1024,
+        12
+      ],
+      [
+        33,
+        4096,
+        1024,
+        6
+      ],
+      [
+        33,
+        1024,
+        4096,
+        6
+      ],
+      [
+        8,
+        1024,
+        1024,
+        37
+      ],
+      [
+        6,
+        1024,
+        1024,
+        12
+      ],
+      [
+        8,
+        4096,
+        1024,
+        6
+      ],
+      [
+        8,
+        1024,
+        4096,
+        6
+      ],
+      [
+        4096,
+        2048,
+        68,
+        8
+      ],
+      [
+        1,
+        2048,
+        2048,
+        8
+      ],
+      [
+        1,
+        6144,
+        2048,
+        8
+      ],
+      [
+        1,
+        256,
+        2048,
+        680
+      ],
+      [
+        1,
+        6144,
+        256,
+        672
+      ],
+      [
+        4096,
+        2048,
+        2048,
+        1344
+      ],
+      [
+        512,
+        2048,
+        1024,
+        448
+      ],
+      [
+        4096,
+        8192,
+        2048,
+        224
+      ],
+      [
+        4096,
+        2048,
+        8192,
+        224
+      ],
+      [
+        1,
+        4096,
+        256,
+        8
+      ],
+      [
+        4096,
+        64,
+        2048,
+        8
+      ]
+    ]
+  },
+  "pixel_hash": "c33f8f3d6b0e871cf97d6c8b3fd6d2609907f1531b671df0737de6885d48b923",
+  "png": "turbo-lighthouse-int8.png",
+  "torch_version": "2.12.1+cu126",
+  "device": "Tesla P40",
+  "dll_hashes": {
+    "w8a8.py": "9d695a3c44231f0bc0df2351b6d98c1922aa8a7580dac7bead56aa170e8b0820",
+    "plain.ptx": "5a5ac4fe5d4029ec0008db63bc3119d67f1c40a9714733a9d17325f1186b3e94"
+  },
+  "version": "W8A8-cuBLAS12"
+}

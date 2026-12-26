@@ -1,3 +1,57 @@
+# Pascal Unleashed v3.0.0 · ComfyUI on Tesla P40
+
+**P40 生图实测，XXX-Ray 每张采样从 23.61 秒降到 12.78 秒，Anima Turbo 从 19.31 秒降到 12.23 秒。**
+
+On a Tesla P40, INT8 sampling reached **1.85×** on XXX-Ray and **1.58×** on Anima Turbo versus native FP32. Compare the same seeds below. The three presets trade image similarity for speed.
+
+[下载 Windows x64 便携包 · Download](https://github.com/YuiBai468/Pascal-Unleashed/releases/download/v3.0.0/Pascal-Unleashed-v3.0.0-Windows-x64.zip) · [16 张原图与离线滑动对比 · Gallery](https://github.com/YuiBai468/Pascal-Unleashed/releases/download/v3.0.0/Pascal-Unleashed-v3.0.0-Gallery.zip) · [发布说明 · Release](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v3.0.0)
+
+| P40 · batch 1 | FP32 原生 | Slow 低速 | Fast 高速 | INT8 | INT8 每张节省 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| XXX-Ray v1.1 DMD2 · 896 × 1152 · 10 步 | 23.61 s | 19.27 s | 17.10 s | **12.78 s** | **10.83 s · 45.9%** |
+| Anima Turbo v1.1 · 1024 × 1024 · 8 步 | 19.31 s | 18.46 s | 14.36 s | **12.23 s** | **7.07 s · 36.6%** |
+
+### XXX-Ray · 同一个 Seed，海面上有几只海鸥？
+
+从左到右看灯塔下方的海面，FP32 和低速档各有两只海鸥，高速档三只，INT8 四只。再看第二行左下角的闹钟，指针也跟着变了。
+
+![XXX-Ray on Tesla P40. Native FP32, Slow, Fast and INT8, from left to right.](pascal-unleashed-v3/gallery/xxx.png)
+
+### Anima Turbo · 看猫毛、窗框和远处的屋顶
+
+高速档每张少等 **4.94 秒**，橘猫图与 FP32 的 SSIM 为 **0.9402**。INT8 又省了约 2.13 秒，猫毛更蓬松，窗外的建筑和光线也有明显变化。
+
+![Anima Turbo on Tesla P40. Same prompts, seeds and sampling settings in each row.](pascal-unleashed-v3/gallery/turbo.png)
+
+**怎么选**　想尽量复现原图选 **Slow**，日常看效果选 **Fast**，批量试提示词选 **INT8**。需要原生计算时选 **Native**。四个场景对 FP32 的平均 SSIM 分别为 0.9864、0.8717、0.6195。SSIM 衡量同一张图的结构相似度，不能当成审美评分。
+
+**Timing**　每格是预热后三次采样的均值，灯塔两次、橘猫一次。计入首次权重量化，排除模型加载、提示词编码、首次 PTX 编译、VAE 解码和存盘。INT8 在单次采样内缓存权重，Slow 和 Fast 关闭权重缓存。速度和构图变化取决于显卡、模型与输入。
+
+[实测数据 · Timing](pascal-unleashed-v3/results/timing.csv) · [逐图指标 · SSIM](pascal-unleashed-v3/results/quality.csv) · [24 次原始记录 · Runs](pascal-unleashed-v3/results/comparison)
+
+
+## 在 ComfyUI 里运行 · Quick start
+
+1. 下载 **Windows-x64.zip** 并完整解压，保留相对目录。已有 v2 用户可并排使用。请关闭同进程内其他 Linear 加速补丁，避免重复加载开发版节点。
+2. 用 PowerShell 在解压后的项目目录运行下方命令。将路径换成包含 `main.py` 的 ComfyUI 目录。脚本默认使用其中的 `.venv`，也可以用 `-PythonExe` 指向已有的 ComfyUI Python。
+3. 打开 [本地界面](http://127.0.0.1:8197/)，拖入 [示例工作流](pascal-unleashed-v3/workflows)，选择本机模型。在 **Pascal v3 · Adaptive KSampler** 的 `backend` 下拉框中切换 `slow`、`fast`、`int8` 或 `native`。两个示例均默认选用 `slow`。对照时保持种子固定。
+
+```powershell
+.\Start-ComfyV3.ps1 -ComfyRoot 'D:\ComfyUI'
+```
+
+Extract the entire Windows x64 ZIP. Run the command above from the extracted project with your ComfyUI path, then import an example workflow. Choose **Slow** for fidelity, **Fast** for a balance or **INT8** for quick previews. **Native** runs the original sampler. The launcher starts a local FP32 instance on port 8197. Supply your own checkpoints, NVIDIA driver and CUDA 12 PyTorch environment with Pascal support.
+
+**实测环境**　Windows x64、Tesla P40 24 GB、PyTorch 2.12.1+cu126、FP32 模型。每个进程串行采样。普通 INT8 对去噪阶段的 FP32 Linear 使用 W8A8 与 INT32 累加，其余运算沿用原有路径。测试中保留了 FP32 权重，量化缓存另占约 1.92 / 2.08 GiB。权重在单次采样期间须保持不变。低显存、动态修改权重或需要严格复现时建议选 `native`。下载包不含模型或 CUDA 库。
+
+
+[v3 使用与构建说明 · Build](pascal-unleashed-v3/README.md) · [PyTorch / SDK](pascal-unleashed-v3/src/API.md) · [v2 控制面板 · Legacy panel](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v2.0.0) · [MITNC-1.0](LICENSE)
+
+---
+
+<details>
+<summary>历史版本 · v2.0.0 SDK, Windows panel and benchmarks</summary>
+
 # Pascal Unleashed v2.0.0
 
 **Practical accelerated GEMM for NVIDIA Pascal GPUs on Windows — FP16 inputs, INT8/DP4A computation, FP32 output.**
@@ -97,3 +151,5 @@ $cuda12 = 'C:\path\to\cuda12\bin'
 源码采用 [MIT + NO CLAUDE (MITNC-1.0) 许可证](pascal-unleashed-v2/LICENSE)。CUDA 库和驱动由用户环境提供。
 
 [v1.0.0 历史发行版](https://github.com/YuiBai468/Pascal-Unleashed/releases/tag/v1.0.0)
+
+</details>

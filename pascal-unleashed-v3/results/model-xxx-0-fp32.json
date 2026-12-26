@@ -1,0 +1,19 @@
+{
+  "model": "xxx",
+  "seed": 249841237248077,
+  "steps": 10,
+  "width": 896,
+  "height": 1152,
+  "cfg": 1.2,
+  "sampler": "lcm",
+  "scheduler": "exponential",
+  "profile": false,
+  "mode": "fp32",
+  "seconds": 23.627209199999925,
+  "peak_torch_bytes": 12996425216,
+  "metrics": {},
+  "init_seconds": 0.0,
+  "linear": [],
+  "mse": 0.0,
+  "reasons": []
+}

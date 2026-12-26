@@ -1,0 +1,19 @@
+{
+  "model": "turbo",
+  "seed": 182542122411276,
+  "steps": 8,
+  "width": 1024,
+  "height": 1024,
+  "cfg": 1.0,
+  "sampler": "euler",
+  "scheduler": "simple",
+  "profile": false,
+  "mode": "fp32",
+  "seconds": 19.29376719999709,
+  "peak_torch_bytes": 11183246336,
+  "metrics": {},
+  "init_seconds": 0.0,
+  "linear": [],
+  "mse": 0.0,
+  "reasons": []
+}

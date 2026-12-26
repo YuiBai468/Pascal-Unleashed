@@ -1,0 +1,391 @@
+{
+  "nonfinite": [
+    {
+      "operand": "a",
+      "row": 0,
+      "column": 0,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "a",
+      "row": 132,
+      "column": 257,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "a",
+      "row": 264,
+      "column": 514,
+      "bits": "0x7e01"
+    },
+    {
+      "operand": "a",
+      "row": 396,
+      "column": 771,
+      "bits": "0x7c01"
+    },
+    {
+      "operand": "a",
+      "row": 528,
+      "column": 1028,
+      "bits": "0xffff"
+    },
+    {
+      "operand": "a",
+      "row": 660,
+      "column": 1285,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "a",
+      "row": 792,
+      "column": 1542,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "a",
+      "row": 924,
+      "column": 1799,
+      "bits": "0x7e01"
+    },
+    {
+      "operand": "a",
+      "row": 1056,
+      "column": 2048,
+      "bits": "0x7c01"
+    },
+    {
+      "operand": "a",
+      "row": 1188,
+      "column": 2305,
+      "bits": "0xffff"
+    },
+    {
+      "operand": "a",
+      "row": 1320,
+      "column": 2562,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "a",
+      "row": 1453,
+      "column": 2819,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "a",
+      "row": 1585,
+      "column": 3076,
+      "bits": "0x7e01"
+    },
+    {
+      "operand": "a",
+      "row": 1717,
+      "column": 3333,
+      "bits": "0x7c01"
+    },
+    {
+      "operand": "a",
+      "row": 1849,
+      "column": 3590,
+      "bits": "0xffff"
+    },
+    {
+      "operand": "a",
+      "row": 1981,
+      "column": 3847,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "a",
+      "row": 2113,
+      "column": 248,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "a",
+      "row": 2245,
+      "column": 505,
+      "bits": "0x7e01"
+    },
+    {
+      "operand": "a",
+      "row": 2377,
+      "column": 762,
+      "bits": "0x7c01"
+    },
+    {
+      "operand": "a",
+      "row": 2509,
+      "column": 1019,
+      "bits": "0xffff"
+    },
+    {
+      "operand": "a",
+      "row": 2641,
+      "column": 1276,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "a",
+      "row": 2774,
+      "column": 1533,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "a",
+      "row": 2906,
+      "column": 1790,
+      "bits": "0x7e01"
+    },
+    {
+      "operand": "a",
+      "row": 3038,
+      "column": 2047,
+      "bits": "0x7c01"
+    },
+    {
+      "operand": "a",
+      "row": 3170,
+      "column": 2296,
+      "bits": "0xffff"
+    },
+    {
+      "operand": "a",
+      "row": 3302,
+      "column": 2553,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "a",
+      "row": 3434,
+      "column": 2810,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "a",
+      "row": 3566,
+      "column": 3067,
+      "bits": "0x7e01"
+    },
+    {
+      "operand": "a",
+      "row": 3698,
+      "column": 3324,
+      "bits": "0x7c01"
+    },
+    {
+      "operand": "a",
+      "row": 3830,
+      "column": 3581,
+      "bits": "0xffff"
+    },
+    {
+      "operand": "a",
+      "row": 3962,
+      "column": 3838,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "a",
+      "row": 4095,
+      "column": 4095,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "b",
+      "row": 0,
+      "column": 0,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "b",
+      "row": 132,
+      "column": 257,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "b",
+      "row": 264,
+      "column": 514,
+      "bits": "0x7e01"
+    },
+    {
+      "operand": "b",
+      "row": 396,
+      "column": 771,
+      "bits": "0x7c01"
+    },
+    {
+      "operand": "b",
+      "row": 528,
+      "column": 1028,
+      "bits": "0xffff"
+    },
+    {
+      "operand": "b",
+      "row": 660,
+      "column": 1285,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "b",
+      "row": 792,
+      "column": 1542,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "b",
+      "row": 924,
+      "column": 1799,
+      "bits": "0x7e01"
+    },
+    {
+      "operand": "b",
+      "row": 1056,
+      "column": 2048,
+      "bits": "0x7c01"
+    },
+    {
+      "operand": "b",
+      "row": 1188,
+      "column": 2305,
+      "bits": "0xffff"
+    },
+    {
+      "operand": "b",
+      "row": 1320,
+      "column": 2562,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "b",
+      "row": 1453,
+      "column": 2819,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "b",
+      "row": 1585,
+      "column": 3076,
+      "bits": "0x7e01"
+    },
+    {
+      "operand": "b",
+      "row": 1717,
+      "column": 3333,
+      "bits": "0x7c01"
+    },
+    {
+      "operand": "b",
+      "row": 1849,
+      "column": 3590,
+      "bits": "0xffff"
+    },
+    {
+      "operand": "b",
+      "row": 1981,
+      "column": 3847,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "b",
+      "row": 2113,
+      "column": 248,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "b",
+      "row": 2245,
+      "column": 505,
+      "bits": "0x7e01"
+    },
+    {
+      "operand": "b",
+      "row": 2377,
+      "column": 762,
+      "bits": "0x7c01"
+    },
+    {
+      "operand": "b",
+      "row": 2509,
+      "column": 1019,
+      "bits": "0xffff"
+    },
+    {
+      "operand": "b",
+      "row": 2641,
+      "column": 1276,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "b",
+      "row": 2774,
+      "column": 1533,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "b",
+      "row": 2906,
+      "column": 1790,
+      "bits": "0x7e01"
+    },
+    {
+      "operand": "b",
+      "row": 3038,
+      "column": 2047,
+      "bits": "0x7c01"
+    },
+    {
+      "operand": "b",
+      "row": 3170,
+      "column": 2296,
+      "bits": "0xffff"
+    },
+    {
+      "operand": "b",
+      "row": 3302,
+      "column": 2553,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "b",
+      "row": 3434,
+      "column": 2810,
+      "bits": "0xfc00"
+    },
+    {
+      "operand": "b",
+      "row": 3566,
+      "column": 3067,
+      "bits": "0x7e01"
+    },
+    {
+      "operand": "b",
+      "row": 3698,
+      "column": 3324,
+      "bits": "0x7c01"
+    },
+    {
+      "operand": "b",
+      "row": 3830,
+      "column": 3581,
+      "bits": "0xffff"
+    },
+    {
+      "operand": "b",
+      "row": 3962,
+      "column": 3838,
+      "bits": "0x7c00"
+    },
+    {
+      "operand": "b",
+      "row": 4095,
+      "column": 4095,
+      "bits": "0xfc00"
+    }
+  ],
+  "guard_reject": true,
+  "sentinel_preserved": true,
+  "replay_identical": true
+}

@@ -1,0 +1,262 @@
+{
+  "model": "turbo",
+  "seed": 182542122411276,
+  "steps": 3,
+  "width": 1024,
+  "height": 1024,
+  "cfg": 1.0,
+  "sampler": "euler",
+  "scheduler": "simple",
+  "profile": true,
+  "mode": "slow",
+  "seconds": 8.119219799991697,
+  "peak_torch_bytes": 11719377408,
+  "metrics": {
+    "version": "2.0.0",
+    "pid": 2544,
+    "loaded": true,
+    "requested": "slow",
+    "actual": "slow",
+    "accelerated": 534,
+    "native": 950,
+    "fallback": 950,
+    "logical_ops": 40783829794816,
+    "milliseconds": 4558.246208516881,
+    "tflops": 1.0854823775697076,
+    "reason": 0,
+    "workspace_bytes": 368759040
+  },
+  "linear": [
+    {
+      "m": 4096,
+      "n": 2048,
+      "k": 8192,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 84,
+      "ms": 1427.1344299316406,
+      "host_ms": 1499.5884999952978
+    },
+    {
+      "m": 4096,
+      "n": 2048,
+      "k": 2048,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 239,
+      "ms": 1021.4106554985046,
+      "host_ms": 1252.4572000984335
+    },
+    {
+      "m": 4096,
+      "n": 2048,
+      "k": 2048,
+      "dtype": "torch.float32",
+      "path": "gpu",
+      "calls": 265,
+      "ms": 987.4380168914795,
+      "host_ms": 3425.5060999275884
+    },
+    {
+      "m": 4096,
+      "n": 8192,
+      "k": 2048,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 37,
+      "ms": 553.1023378372192,
+      "host_ms": 587.1484000381315
+    },
+    {
+      "m": 4096,
+      "n": 8192,
+      "k": 2048,
+      "dtype": "torch.float32",
+      "path": "gpu",
+      "calls": 47,
+      "ms": 544.2917728424072,
+      "host_ms": 588.1248000805499
+    },
+    {
+      "m": 33,
+      "n": 1024,
+      "k": 1024,
+      "dtype": "torch.float32",
+      "path": "gpu",
+      "calls": 37,
+      "ms": 158.96576711535454,
+      "host_ms": 159.0868999628583
+    },
+    {
+      "m": 512,
+      "n": 2048,
+      "k": 1024,
+      "dtype": "torch.float32",
+      "path": "gpu",
+      "calls": 156,
+      "ms": 122.57638436555862,
+      "host_ms": 123.30489998566918
+    },
+    {
+      "m": 1,
+      "n": 6144,
+      "k": 256,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 252,
+      "ms": 41.263071835041046,
+      "host_ms": 42.20550012541935
+    },
+    {
+      "m": 1,
+      "n": 256,
+      "k": 2048,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 255,
+      "ms": 36.846559785306454,
+      "host_ms": 53.653200026019476
+    },
+    {
+      "m": 512,
+      "n": 2048,
+      "k": 1024,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 12,
+      "ms": 8.464671969413757,
+      "host_ms": 8.502500015310943
+    },
+    {
+      "m": 8,
+      "n": 1024,
+      "k": 1024,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 37,
+      "ms": 5.919743999838829,
+      "host_ms": 6.022999994456768
+    },
+    {
+      "m": 29,
+      "n": 1024,
+      "k": 1024,
+      "dtype": "torch.float32",
+      "path": "gpu",
+      "calls": 12,
+      "ms": 5.218303948640823,
+      "host_ms": 5.256000004010275
+    },
+    {
+      "m": 33,
+      "n": 4096,
+      "k": 1024,
+      "dtype": "torch.float32",
+      "path": "gpu",
+      "calls": 6,
+      "ms": 5.175296068191528,
+      "host_ms": 5.194300014409237
+    },
+    {
+      "m": 4096,
+      "n": 2048,
+      "k": 68,
+      "dtype": "torch.float32",
+      "path": "gpu",
+      "calls": 3,
+      "ms": 5.021951913833618,
+      "host_ms": 5.038500006776303
+    },
+    {
+      "m": 33,
+      "n": 1024,
+      "k": 4096,
+      "dtype": "torch.float32",
+      "path": "gpu",
+      "calls": 5,
+      "ms": 4.116479992866516,
+      "host_ms": 4.132100017159246
+    },
+    {
+      "m": 4096,
+      "n": 64,
+      "k": 2048,
+      "dtype": "torch.float32",
+      "path": "gpu",
+      "calls": 3,
+      "ms": 3.2337920665740967,
+      "host_ms": 5.32270000257995
+    },
+    {
+      "m": 33,
+      "n": 1024,
+      "k": 4096,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 1,
+      "ms": 2.978816032409668,
+      "host_ms": 2.986299994518049
+    },
+    {
+      "m": 6,
+      "n": 1024,
+      "k": 1024,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 12,
+      "ms": 1.703935980796814,
+      "host_ms": 1.731700001982972
+    },
+    {
+      "m": 8,
+      "n": 4096,
+      "k": 1024,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 6,
+      "ms": 1.3168639838695526,
+      "host_ms": 1.334200002020225
+    },
+    {
+      "m": 8,
+      "n": 1024,
+      "k": 4096,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 6,
+      "ms": 1.290240004658699,
+      "host_ms": 1.3060999917797744
+    },
+    {
+      "m": 1,
+      "n": 6144,
+      "k": 2048,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 3,
+      "ms": 0.8939520120620728,
+      "host_ms": 0.901999999769032
+    },
+    {
+      "m": 1,
+      "n": 2048,
+      "k": 2048,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 3,
+      "ms": 0.7342080175876617,
+      "host_ms": 0.7427000091411173
+    },
+    {
+      "m": 1,
+      "n": 4096,
+      "k": 256,
+      "dtype": "torch.float32",
+      "path": "native",
+      "calls": 3,
+      "ms": 0.6727679818868637,
+      "host_ms": 0.6809000042267144
+    }
+  ],
+  "mse": 0.004881704691797495
+}

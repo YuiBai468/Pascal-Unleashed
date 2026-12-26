@@ -1,0 +1,26 @@
+[
+  {
+    "mode": "int8",
+    "seconds": 12.778831499999797,
+    "pixel_hash": "480f69fd31c26d679f292434192baa249df410cc407f4a9542de1d37b2657687",
+    "matches_reference": true
+  },
+  {
+    "mode": "fast",
+    "seconds": 16.958184600000095,
+    "pixel_hash": "8ac5000f39a5f6072c50cb1692e104234b16690486d90fad2f5ec31ad712542d",
+    "matches_reference": true
+  },
+  {
+    "mode": "slow",
+    "seconds": 19.21262469999965,
+    "pixel_hash": "498adb34a6896a16cc6feb2f944bafca560021b075194d9572469ef07550eeb7",
+    "matches_reference": true
+  },
+  {
+    "mode": "native",
+    "seconds": 23.591849899999943,
+    "pixel_hash": "343a4dd8bd36cf894d8ed9c57ed2d1680cbf05692411a67f874ab97b59e9aa69",
+    "matches_reference": true
+  }
+]

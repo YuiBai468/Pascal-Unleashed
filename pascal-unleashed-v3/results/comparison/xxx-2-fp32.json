@@ -1,0 +1,31 @@
+{
+  "model": "xxx",
+  "scene": "cat",
+  "prompt": "Close-up portrait of a fluffy orange tabby cat with green eyes sitting beside a small brass alarm clock and a fern on a wooden windowsill, rainy street beyond the window, soft natural window light, intricate whiskers and detailed fur, no people",
+  "negative": "blurry, text, watermark",
+  "seed": 4830210573,
+  "steps": 10,
+  "width": 896,
+  "height": 1152,
+  "cfg": 1.2,
+  "sampler": "lcm",
+  "scheduler": "exponential",
+  "mode": "fp32",
+  "round": 2,
+  "init_s": 1.550000160932541e-05,
+  "sample_s": 23.59359289999884,
+  "close_s": 8.000006346264854e-07,
+  "decode_s": 1.0778634999987844,
+  "total_s": 24.671472699999867,
+  "peak_torch_bytes": 15016667136,
+  "metrics": {},
+  "pixel_hash": "d43888576448ca7188d19ec9ad7a02dd21b7ab9ce3677c43e7053b20f8018bad",
+  "png": "xxx-cat-fp32.png",
+  "torch_version": "2.12.1+cu126",
+  "device": "Tesla P40",
+  "dll_hashes": {
+    "PascalUnleashed.dll": "1724a0feb09a250db5d585cf1acdfc5d1c08db70d864e36721d233d5ce1c123c",
+    "pascal_sm61.ptx": "df8f9633568ea9667c0cc118552fcae91f70fa9a721bd53278d5aad0ef094a17"
+  },
+  "version": "3.0.0.dev2"
+}

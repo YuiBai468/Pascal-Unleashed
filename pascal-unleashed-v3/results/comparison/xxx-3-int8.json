@@ -1,0 +1,118 @@
+{
+  "model": "xxx",
+  "scene": "lighthouse",
+  "prompt": "A red lighthouse on a rocky island, clear blue sky, sea foam, sunset light, seagulls, detailed landscape illustration, no people",
+  "negative": "blurry, text, watermark",
+  "seed": 249841237248077,
+  "steps": 10,
+  "width": 896,
+  "height": 1152,
+  "cfg": 1.2,
+  "sampler": "lcm",
+  "scheduler": "exponential",
+  "mode": "int8",
+  "round": 3,
+  "init_s": 0.0013426000004983507,
+  "sample_s": 12.981437999998889,
+  "close_s": 0.0019329999995534308,
+  "decode_s": 1.083655300000828,
+  "total_s": 14.068368899999768,
+  "peak_torch_bytes": 15324879872,
+  "metrics": {
+    "accelerated": 7430,
+    "native": 0,
+    "packed": 743,
+    "hits": 6687,
+    "logical_ops": 85739909939200,
+    "cache_bytes": 2238467840,
+    "shapes": [
+      [
+        2,
+        1280,
+        320,
+        10
+      ],
+      [
+        2,
+        1280,
+        1280,
+        90
+      ],
+      [
+        2,
+        1280,
+        2816,
+        10
+      ],
+      [
+        2,
+        320,
+        1280,
+        50
+      ],
+      [
+        2,
+        640,
+        1280,
+        50
+      ],
+      [
+        8064,
+        640,
+        640,
+        700
+      ],
+      [
+        154,
+        640,
+        2048,
+        200
+      ],
+      [
+        8064,
+        5120,
+        640,
+        100
+      ],
+      [
+        8064,
+        640,
+        2560,
+        100
+      ],
+      [
+        2016,
+        1280,
+        1280,
+        3720
+      ],
+      [
+        154,
+        1280,
+        2048,
+        1200
+      ],
+      [
+        2016,
+        10240,
+        1280,
+        600
+      ],
+      [
+        2016,
+        1280,
+        5120,
+        600
+      ]
+    ]
+  },
+  "pixel_hash": "480f69fd31c26d679f292434192baa249df410cc407f4a9542de1d37b2657687",
+  "png": "xxx-lighthouse-int8.png",
+  "torch_version": "2.12.1+cu126",
+  "device": "Tesla P40",
+  "dll_hashes": {
+    "w8a8.py": "9d695a3c44231f0bc0df2351b6d98c1922aa8a7580dac7bead56aa170e8b0820",
+    "plain.ptx": "5a5ac4fe5d4029ec0008db63bc3119d67f1c40a9714733a9d17325f1186b3e94"
+  },
+  "version": "W8A8-cuBLAS12"
+}

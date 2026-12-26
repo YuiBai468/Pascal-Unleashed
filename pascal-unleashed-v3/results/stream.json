@@ -1,0 +1,86 @@
+{
+  "device": "Tesla P40",
+  "shape": [
+    4096,
+    4096,
+    4096
+  ],
+  "nondefault_streams": [
+    {
+      "seeds": [
+        2109,
+        43
+      ],
+      "batches": 2,
+      "elements_compared": 33554432,
+      "mode": 3,
+      "reason": 0,
+      "milliseconds": 15.277600288391113,
+      "tflops": 17.992217478871314,
+      "accelerated": 2,
+      "native": 0,
+      "fallback": 0,
+      "logical_ops": 274877906944,
+      "workspace_bytes": 73515264
+    },
+    {
+      "seeds": [
+        43,
+        2109
+      ],
+      "batches": 2,
+      "elements_compared": 33554432,
+      "mode": 3,
+      "reason": 0,
+      "milliseconds": 15.015263557434082,
+      "tflops": 18.306565575261413,
+      "accelerated": 2,
+      "native": 0,
+      "fallback": 0,
+      "logical_ops": 274877906944,
+      "workspace_bytes": 73515264
+    }
+  ],
+  "repeated_buffers": [
+    {
+      "seed": 2109,
+      "caller_stream": 0,
+      "rejected": false,
+      "elements_compared": 16777216
+    },
+    {
+      "seed": 2109,
+      "caller_stream": 1,
+      "rejected": false,
+      "elements_compared": 16777216
+    },
+    {
+      "seed": 43,
+      "caller_stream": 0,
+      "rejected": false,
+      "elements_compared": 16777216
+    },
+    {
+      "seed": null,
+      "caller_stream": 1,
+      "rejected": true,
+      "elements_compared": 16777216
+    },
+    {
+      "seed": 2109,
+      "caller_stream": 0,
+      "rejected": false,
+      "elements_compared": 16777216
+    }
+  ],
+  "guards": {
+    "alpha_beta": true,
+    "cache_repeated_exact": true,
+    "aligned_outlier_unmodified": true,
+    "nonfinite_unmodified": true,
+    "nonfinite_both_operands": true,
+    "isolated_outliers_guarded": true,
+    "aligned_fallback_exact": true,
+    "zero_accelerated": true
+  }
+}
